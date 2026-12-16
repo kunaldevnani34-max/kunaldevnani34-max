@@ -29,14 +29,11 @@ I'm a full-stack developer who enjoys building practical applications from polis
 
 ## 🧩 Competitive Programming
 
-I practice problem solving on both **Codeforces** and **CodeChef**.
+<div align="center">
 
-| Platform | Current rating | Rank / standing |
-|:--|:--:|:--|
-| [Codeforces](https://codeforces.com/profile/kunal-coder) | **1347 · Pupil** | [View profile ↗](https://codeforces.com/profile/kunal-coder) |
-| [CodeChef](https://www.codechef.com/users/savvy_deed_65) | **1619 · 3★** | **116** problems solved · **25** contests · Global **#12,937** · India **#12,061** |
+<a href="https://codeforces.com/profile/kunal-coder"><img src="https://img.shields.io/badge/CODEFORCES-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces profile" /></a> &nbsp; <a href="https://www.codechef.com/users/savvy_deed_65"><img src="https://img.shields.io/badge/CODECHEF-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef profile" /></a>
 
-<a href="https://codeforces.com/profile/kunal-coder"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=kunal-coder&theme=dark" alt="Codeforces rating and profile statistics for kunal-coder" /></a>
+</div>
 
 ## 🚀 Featured Projects
 
